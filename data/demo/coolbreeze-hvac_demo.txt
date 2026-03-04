@@ -1,0 +1,43 @@
+[Demo Call Recording - CoolBreeze HVAC Services]
+[Date: January 22, 2025]
+[Speakers: Sarah (Clara Sales Rep), James Whitaker (Owner, CoolBreeze HVAC)]
+
+Sarah: James, thanks for joining me on this call. I know your days are busy.
+
+James: Yeah, winter is our peak season. Furnaces dying left and right. But yeah, I want to see what you guys offer because we're drowning in calls.
+
+Sarah: Tell me about CoolBreeze.
+
+James: We're CoolBreeze HVAC Services. We're based in Detroit, Michigan. Been in business for about 12 years. We do heating and cooling — furnace installation and repair, AC installation and repair, ductwork, indoor air quality systems, and boiler service. We're primarily residential but we do some light commercial work too.
+
+Sarah: And what's the call volume looking like?
+
+James: We probably get 40 to 50 calls a day in winter, 30-ish in summer. After hours we get maybe eight to ten calls. The problem is I only have two people in the office answering phones and they can't keep up. Calls go to voicemail, people hang up and call our competitor instead.
+
+Sarah: That's real revenue walking out the door. What about after-hours emergencies?
+
+James: No heat in January in Detroit is absolutely an emergency. Someone's furnace goes out at midnight when it's minus ten outside, that's a life safety issue. Same with a gas smell or CO alarm. Those need immediate attention. But somebody wanting to schedule a spring AC tune-up can wait until morning.
+
+Sarah: Makes sense. What are your hours?
+
+James: Office is open Monday through Saturday, 8 AM to 6 PM Eastern. We take calls on Saturday because a lot of homeowners want weekend appointments. Sunday we're closed.
+
+Sarah: And how do you handle after-hours emergencies right now?
+
+James: I'm the after-hours emergency line. My cell phone. It's been that way for 12 years and I'm exhausted. I need to hand this off to my techs but I haven't set up a system for it yet. We have two senior techs who could take on-call shifts.
+
+Sarah: That sounds like exactly what Clara could help with. Let me show you a quick demo of how our AI agent would handle a call for you.
+
+[Demo plays]
+
+James: Okay, that's pretty slick. It actually sounds like a real person. What happens if the tech doesn't answer?
+
+Sarah: We can configure fallback logic. If the first tech doesn't answer within a timeout period, Clara can try the second tech, and if neither answers, she can take a detailed message and send alerts.
+
+James: I'd want a 45-second timeout, try both techs, and if nobody answers, take the message and text me directly. I'm the fallback.
+
+Sarah: All doable. We'd set that up precisely during onboarding.
+
+James: Alright, I'm sold. Let's get this going.
+
+Sarah: Perfect. We'll get your onboarding call scheduled right away.

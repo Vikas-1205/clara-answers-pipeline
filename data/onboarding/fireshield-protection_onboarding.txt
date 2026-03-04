@@ -1,0 +1,49 @@
+[Onboarding Call Recording - FireShield Protection Services]
+[Date: February 3, 2025]
+[Speakers: Marcus (Clara Onboarding), Linda Torres (Operations Manager, FireShield Protection)]
+
+Marcus: Linda, welcome back for the onboarding call. Let's get your Clara agent configured properly.
+
+Linda: Great, I've been looking forward to this. I've got a lot of specific rules we need to cover.
+
+Marcus: Let's start with confirming your business hours. You said Monday through Friday, 8 AM to 4:30 PM Central.
+
+Linda: That's correct. We also close for all federal holidays. On those days, the after-hours rules should apply.
+
+Marcus: Noted. Federal holidays treated as after-hours. Now, your emergency definitions. You had quite a clear list during the demo. Let me read them back and you tell me if anything changes.
+
+Linda: Go ahead.
+
+Marcus: Sprinkler leak or broken head with water flowing, fire alarm going off that won't reset, total fire alarm system failure or panel offline, CO alarm triggered, and situations requiring building evacuation.
+
+Linda: All confirmed. I want to add a few more. Suppression system discharge — like if a clean agent or kitchen hood suppression system goes off, that's an emergency. Also, monitoring signal loss for more than 30 minutes — if our monitoring station loses communication with a panel, that's considered critical. And post-fire inspection requests — if there's been an actual fire at a building and the fire department clears the scene, the building owner usually calls us immediately for inspection, and we treat those as emergencies too.
+
+Marcus: So three additional emergencies: suppression system discharge, monitoring signal loss over 30 minutes, and post-fire inspection requests. Got it.
+
+Linda: Yes. And I want to clarify something about sprinkler calls. If someone calls about a sprinkler leak, Clara needs to ask one key question: is the water actively flowing right now? If yes, that's an emergency and dispatch immediately. If the sprinkler head is just damaged but not leaking, that can wait until business hours.
+
+Marcus: Smart distinction. So the active water flow is the trigger for immediate dispatch.
+
+Linda: Exactly.
+
+Marcus: Now for routing. You mentioned a phone tree with three technicians and yourself as the fallback. Let me get the specifics.
+
+Linda: The phone tree should work like this. First try the on-call tech — we update this number weekly and we'll provide it through your system. Give them 45 seconds to answer. If no answer, try tech number two for 45 seconds. If no answer, try tech number three for 45 seconds. If nobody picks up after all three attempts, call me at 615-555-0342. I'm the final fallback. If I somehow don't answer — which rarely happens — take the caller's information and immediately text all four of us. The message should include the caller's name, number, address, and the nature of the emergency.
+
+Marcus: Four levels of routing. 45 seconds each. You're the final escalation. And the failure mode is mass-text to all four. Perfect.
+
+Linda: One more rule. For after-hours non-emergency calls about inspections — Clara should ask what type of inspection: fire alarm, sprinkler, extinguisher, or suppression. And tell them someone will call them the next business day to schedule. Don't promise a specific time or date.
+
+Marcus: Understood. Collect the inspection type but don't make scheduling commitments.
+
+Linda: Right. Now about ServiceTrade. I mentioned during the demo that we never want sprinkler jobs created automatically in ServiceTrade. Let me expand on that. Actually, we don't want any jobs auto-created in ServiceTrade at all, regardless of type. Not sprinkler, not alarm, not extinguisher, nothing. All job creation goes through our office dispatch process. There are too many variables — customer contracts, warranty status, billing arrangements — that need to be verified before a job is created.
+
+Marcus: Got it. No automatic job creation in ServiceTrade for any service type. All goes through your office team.
+
+Linda: Correct. One last thing — our address. We recently moved to a new office. We're now at 4521 Music Valley Drive, Suite 100, Nashville, TN 37214.
+
+Marcus: Updated. New address 4521 Music Valley Drive, Suite 100, Nashville, TN 37214.
+
+Linda: Perfect. I think that covers everything.
+
+Marcus: Wonderful. We'll build out your agent with all these rules and have it ready for testing.

@@ -1,0 +1,50 @@
+[Onboarding Call Recording - SafeGuard Alarm Systems]
+[Date: February 8, 2025]
+[Speakers: Marcus (Clara Onboarding), Rachel Kim (Office Manager, SafeGuard Alarms)]
+
+Marcus: Rachel, let's get your Clara agent configured with all the details.
+
+Rachel: Perfect. I've prepared a list of everything we need to cover.
+
+Marcus: Great. Let's confirm business hours first. Monday through Friday, 7:30 AM to 5 PM Mountain time.
+
+Rachel: Confirmed. But I need to add something — our monitoring center operates 24/7, 365. Even though the office closes at 5 PM, the monitoring side never stops. So for monitoring-related calls, there's no "after hours" concept — those always need immediate attention. For sales, scheduling, and general inquiries, the normal business hours apply.
+
+Marcus: So monitoring calls are always treated as priority, regardless of time. Got it. That's an important distinction.
+
+Rachel: Exactly. Now let me go through the emergency definitions more carefully. During the demo I gave you a general list, but here are the specific ones:
+
+Fire alarm activation at any client site — always emergency.
+Fire alarm panel offline or in supervisory mode for more than 15 minutes — emergency.
+CO alarm activation — emergency.
+Intrusion alarm at a Category A site — emergency. Category A sites are schools, government buildings, medical facilities, and data centers. Other intrusion alarms are lower priority.
+Sprinkler system tamper alarm — emergency.
+Mass notification system failure — emergency.
+
+Rachel: Non-emergency but still important: routine alarm testing notifications, quarterly inspection scheduling, access control programming requests, CCTV system inquiries, and new installation quotes.
+
+Marcus: That's very specific. I like the Category A distinction for intrusion alarms. Now let's nail down the routing for emergencies.
+
+Rachel: For emergency monitoring calls, the route should be: first try the on-call monitoring technician. We'll give you a rotating number weekly. Give them 30 seconds. If no answer, try our dispatch coordinator, David Chen, at 602-555-0234. Give him 30 seconds. If he doesn't answer, try me at 602-555-0567. 30 seconds for me too. If I don't answer, this should never happen, but if it does, take the caller's full information — name, phone, site name, site address, alarm type, and any alarm panel codes they can see — and email it to our emergency distribution list at alerts@safeguardalarms.com. Also text me and David.
+
+Marcus: Four-tier routing. On-call tech, dispatch coordinator David Chen, then you Rachel. 30 seconds each. Failure mode: email alerts distribution list plus text you and David with detailed info.
+
+Rachel: Right. And for the information Clara collects for monitoring emergencies, it's more detailed than a normal service call. We need: caller name, callback number, site name (the building name or business name), site address, which alarm system is activating (fire, CO, intrusion, sprinkler tamper), and if they can see the alarm panel, any codes displayed.
+
+Marcus: Got it. More detailed info collection for monitoring alarms.
+
+Rachel: Now for FieldEdge — during the demo I mentioned we use FieldEdge. Here are the rules. Clara should never create, modify, or cancel any work orders in FieldEdge. All dispatch and scheduling is done by our coordinators. Clara's job is to collect information and route calls, not manage our dispatch system.
+
+Marcus: No FieldEdge modifications at all. Clara handles triage and routing only.
+
+Rachel: Exactly. One more thing. If someone calls about a fire alarm going off and they say the fire department has already been called or is on scene, Clara should still route the call as an emergency, but also note that fire department is on scene. Don't tell them "the fire department will handle it" — we still need our tech onsite to reset the system and inspect after.
+
+Marcus: Important nuance. Fire department on scene doesn't reduce the urgency. Our tech still needs to respond.
+
+Rachel: Right. And our address is 7830 East Camelback Road, Suite 210, Scottsdale, AZ 85251. Not Phoenix — I think I said Phoenix during the demo, but we're actually in Scottsdale.
+
+Marcus: Updated to Scottsdale. Everything else look good?
+
+Rachel: That's everything. Let's get this built.
+
+Marcus: On it, Rachel. We'll have the agent ready for testing.

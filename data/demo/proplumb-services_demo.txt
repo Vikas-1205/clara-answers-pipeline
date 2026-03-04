@@ -1,0 +1,43 @@
+[Demo Call Recording - ProPlumb Services]
+[Date: January 28, 2025]
+[Speakers: Sarah (Clara Sales Rep), Mike O'Brien (Owner, ProPlumb Services)]
+
+Sarah: Mike, thanks for taking the time today. I've been looking forward to showing you what Clara can do.
+
+Mike: Sure thing. My buddy who runs an electrical shop told me about you guys and said it changed everything for him.
+
+Sarah: That's great to hear! So tell me about ProPlumb.
+
+Mike: We're ProPlumb Services. We're a plumbing company based out of Atlanta, Georgia. Our office is at 892 Peachtree Industrial Boulevard, Suite 200, Atlanta, GA 30341. We do everything plumbing — residential and commercial. Drain cleaning, water heater installation and repair, sewer line repair, backflow testing and certification, re-piping, fixture installation, and we also do gas line work.
+
+Sarah: That's a wide range. Where are you feeling the most pain with calls?
+
+Mike: Two things. First, we miss calls during the day because my office person goes to lunch or is on another call. Second, after hours we get a lot of emergency calls — burst pipes, sewer backups, water heaters leaking — and right now those go to my voicemail. I try to call them back quickly, but sometimes I'm asleep or on another call. I estimate we lose three to five emergency jobs a week because people call the next plumber when I don't pick up.
+
+Sarah: That's significant lost revenue. What are your business hours?
+
+Mike: We're open Monday through Friday, 7:30 AM to 5:30 PM Eastern. Closed weekends, though I personally take emergency calls on weekends too.
+
+Sarah: And for emergencies, what qualifies?
+
+Mike: Burst pipe, major leak, sewer backup into the house, complete loss of water, gas leak or gas smell, water heater failure with flooding. Those are emergencies. Dripping faucet, running toilet, wanting a quote for a bathroom remodel — those are not emergencies and can wait.
+
+Sarah: Crystal clear. How do you want emergencies routed?
+
+Mike: I want them to come to me first. If I don't answer within 60 seconds, try my lead tech Danny. If Danny doesn't answer in 60 seconds, take a message and text us both. We need to get back to them within 15 minutes for emergencies.
+
+Sarah: Got it. Let me show you how Clara would handle that.
+
+[Demo plays]
+
+Mike: I like it. The voice sounds professional, doesn't sound robotic. One thing — for the after-hours non-emergency calls, I don't want Clara telling people anything about pricing. No quotes, no estimates, nothing about cost. Just take a message.
+
+Sarah: That's a smart boundary. We can make sure Clara never discusses pricing. Just collect info and let the caller know someone will follow up.
+
+Mike: Perfect. And another thing — we use QuickBooks for invoicing. I don't need Clara touching QuickBooks at all, but I wanted to mention it in case it matters.
+
+Sarah: Noted. We'll discuss any integration details during onboarding. Are you ready to move forward?
+
+Mike: Yeah, let's do this.
+
+Sarah: Great. We'll get the onboarding call set up.

@@ -1,0 +1,41 @@
+[Demo Call Recording - SafeGuard Alarm Systems]
+[Date: January 25, 2025]
+[Speakers: Marcus (Clara Sales Rep), Rachel Kim (Office Manager, SafeGuard Alarms)]
+
+Marcus: Rachel, great to have you on the call. I understand you're interested in improving your call handling.
+
+Rachel: Yes, definitely. We've been getting more business and our current setup isn't scaling. We need a better system for answering calls, especially after hours.
+
+Marcus: Tell me about SafeGuard.
+
+Rachel: We're SafeGuard Alarm Systems. We're in Phoenix, Arizona. We do fire alarm installation, fire alarm monitoring, fire alarm inspection, security system installation, access control, and CCTV installations. We serve the entire Phoenix metro area. We're mostly commercial — office buildings, warehouses, retail stores, schools.
+
+Marcus: That's great. What's your biggest challenge right now?
+
+Rachel: After-hours monitoring alarms. When a fire alarm goes off at a building we monitor, we need to verify the alarm, try to reach the building contact, and potentially dispatch a technician. Right now I have one dedicated person for after-hours, but if they're on another call, the second alarm falls through the cracks. We had an incident last month where a panel fault at a school didn't get addressed for four hours because our on-call person was dealing with another issue.
+
+Marcus: That's a serious concern, especially with schools and public buildings. How do you handle it currently?
+
+Rachel: The monitoring station sends alerts to our after-hours person via phone. They're supposed to call the building contact, determine if a tech needs to go out, and dispatch if needed. But it's one person trying to juggle everything.
+
+Marcus: And what counts as an emergency versus routine for SafeGuard?
+
+Rachel: Emergency is any alarm activation — fire alarm triggered, panel offline or in trouble, CO alarm, intrusion alarm at a sensitive location. Non-emergency is inspection scheduling, system additions or upgrades, quote requests, and general account questions.
+
+Marcus: Your business hours?
+
+Rachel: Monday through Friday, 7:30 AM to 5 PM Mountain time. But our monitoring is 24/7.
+
+Marcus: Understood. Let me show you how Clara could help. For your scenario, Clara could act as the first point of contact. When monitoring alerts come in, Clara could handle the initial triage — verify alarm type, contact the building representative, and if it's a real emergency, transfer the call to your on-call tech. This frees up your person to focus on dispatching and real emergencies.
+
+Rachel: Can Clara handle multiple calls at the same time?
+
+Marcus: Yes, that's one of the big advantages. Clara can handle concurrent calls, so you never miss an alarm while your person is on another line.
+
+Rachel: That's exactly what we need. What about our FieldEdge system? We use FieldEdge for dispatching and scheduling.
+
+Marcus: We'll make note of that for onboarding. We'll want to understand your FieldEdge workflow so Clara doesn't create any conflicts.
+
+Rachel: Sounds good. I want to move forward.
+
+Marcus: Excellent. We'll schedule your onboarding call to finalize configuration details.

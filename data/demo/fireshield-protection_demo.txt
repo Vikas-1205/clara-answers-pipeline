@@ -1,0 +1,45 @@
+[Demo Call Recording - FireShield Protection Services]
+[Date: January 20, 2025]
+[Speakers: Marcus (Clara Sales Rep), Linda Torres (Operations Manager, FireShield Protection)]
+
+Marcus: Hi Linda, thank you for joining me today. I'm really excited to show you what Clara can do for FireShield.
+
+Linda: Thanks Marcus. Yeah, we've been hearing about AI call answering and figured we should see what's out there. Fire protection is a very specific industry, so I want to make sure it would work for us.
+
+Marcus: Totally understand. Can you start by telling me about your business?
+
+Linda: Sure. We're FireShield Protection Services. We're a full-service fire protection company based in Nashville, Tennessee. We handle fire sprinkler systems, fire alarm installation and monitoring, fire extinguisher service, and emergency lighting. We also do hood cleaning for commercial kitchens. We service about a 100-mile radius around Nashville.
+
+Marcus: That's a comprehensive set of services. What's your main challenge with phone calls?
+
+Linda: Our biggest headache is the after-hours calls. Fire protection is obviously critical — if a sprinkler head breaks and starts flooding a building at 2 AM, that needs to be handled immediately. We get probably ten to fifteen after-hours calls a week, and maybe a third of them are true emergencies. The rest are people wanting to schedule inspections or asking about service agreements, and those can wait.
+
+Marcus: And how are you handling those calls now?
+
+Linda: We have an answering service, but they're not great. They don't understand fire protection, so they treat everything the same. A sprinkler flooding a building gets the same priority as someone asking about an inspection quote. We've had situations where a real emergency didn't get escalated fast enough because the answering service was dealing with routine calls.
+
+Marcus: That's a really common issue. What would you define as a true emergency for FireShield?
+
+Linda: For us, emergencies are sprinkler leaks or broken heads with water flowing, fire alarm system going off and won't reset, total fire alarm system failure or offline, CO alarm triggered, and any situation where the building occupants have been evacuated or need to be. Non-emergencies are scheduling inspections, quotes for new installs, questions about service agreements, and general inquiries.
+
+Marcus: That's really clear. And your business hours?
+
+Linda: We're open Monday through Friday, 8 AM to 4:30 PM Central time. Closed on weekends and holidays.
+
+Marcus: Got it. And for emergency routing, who should get those calls?
+
+Linda: We have an on-call rotation. Three technicians take turns. The calls should go to the phone tree first, which tries each tech in order. If nobody answers, the call should be escalated to me personally. I'm the operations manager and I'm always the last line.
+
+Marcus: Perfect. Let me show you how Clara would handle this. During business hours, Clara would greet callers with your company name, find out what they need, and transfer to your office line. After hours, she'd immediately ask if it's an emergency. If it is, she'd collect the caller's name, number, and the address of the issue, then transfer to your on-call tech. If the transfer fails, she'd assure the caller someone will call back within ten minutes.
+
+Linda: What about the non-emergency after-hours calls?
+
+Marcus: For those, Clara would let the caller know your business hours, take their name, number, and a brief message, and assure them someone will follow up the next business day.
+
+Linda: That sounds much better than what we have now. One important thing — we use ServiceTrade for job management. We never want any sprinkler-related jobs created automatically in ServiceTrade. All sprinkler work needs to be manually entered by our office team because the scoping is very specific.
+
+Marcus: That's a great point to note. We'll make sure that's documented as a constraint.
+
+Linda: I think this could really help us. Let's talk about moving forward.
+
+Marcus: Wonderful. We'll schedule an onboarding call to finalize all the details.

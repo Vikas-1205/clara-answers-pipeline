@@ -1,0 +1,59 @@
+[Onboarding Call Recording - Ben's Electric Solutions]
+[Date: January 28, 2025]
+[Speakers: Sarah (Clara Onboarding), Ben Penoyer (Owner, Ben's Electric Solutions)]
+
+Sarah: Ben, thanks for coming back for the onboarding session. This is where we finalize everything so we can get your Clara agent up and running.
+
+Ben: Great, let's do it. I've been thinking about the details since our demo call.
+
+Sarah: Let's start with your business hours. You mentioned Monday through Friday, 7 AM to 5 PM Eastern. Is that correct?
+
+Ben: Actually, let me update that. We've decided to extend our hours. We're now open Monday through Friday, 7 AM to 6 PM Eastern. We added the extra hour because we were getting a lot of calls between 5 and 6 that were going to voicemail.
+
+Sarah: Got it, 7 AM to 6 PM. And the office address is still 1247 Industrial Parkway, Columbus, OH 43228?
+
+Ben: That's correct.
+
+Sarah: Now let's talk about your emergency routing in detail. You mentioned you have three senior electricians who rotate on-call duty. How exactly do you want the call tree to work?
+
+Ben: Okay, so for emergencies after hours, the call should first go to whoever is on the on-call rotation. We'll provide the current on-call number each week. If the on-call tech doesn't answer within 30 seconds, try the backup tech. If the backup doesn't answer in 30 seconds, try me directly — my cell is 614-555-0199. If I don't answer, take the caller's information and send a text alert to all three of us.
+
+Sarah: So that's three levels: on-call tech, backup tech, then you as the owner. 30 seconds each. And if all three miss, collect info and text everyone. What information should Clara collect in an emergency?
+
+Ben: Caller's name, phone number, the address of the emergency, and a brief description of the issue. That's it. Don't ask them a bunch of questions — if someone's panel is sparking, they don't want to answer twenty questions.
+
+Sarah: Absolutely. Now let me confirm your emergency definitions. You said: no power, sparking outlets, electrical fire or smoke, and generator failure. Anything else you want to add?
+
+Ben: Yes, two more things. EV charger malfunction with overheating should be treated as an emergency — those lithium batteries can be dangerous. And any situation where a customer reports seeing exposed or damaged wiring that could be live.
+
+Sarah: Perfect. So we now have six emergency triggers: no power, sparking, electrical fire or smoke, generator failure in storms, EV charger overheating, and exposed or damaged live wiring.
+
+Ben: That's right.
+
+Sarah: For non-emergency calls after hours, what should Clara do?
+
+Ben: Just take their name, number, and what they need, and tell them someone will call them first thing in the morning, between 7 and 8 AM Eastern. Don't give them any pricing or scheduling promises.
+
+Sarah: Clear. Now about the call transfer. When transferring during business hours, how long should Clara wait before considering it a failed transfer?
+
+Ben: 20 seconds during business hours. If nobody picks up in the office within 20 seconds, take a message.
+
+Sarah: Got it. Different timeout for business hours versus after hours. 20 seconds during the day, 30 seconds after hours.
+
+Ben: Exactly.
+
+Sarah: Any integration constraints we should know about? You mentioned ServiceTrade during the demo.
+
+Ben: Yeah, so we use ServiceTrade for job tracking. The main thing is don't create any new jobs automatically. Clara should never create anything in ServiceTrade. All job creation is done manually by our office staff because we need to properly scope and price each job.
+
+Sarah: Understood. No automatic job creation in ServiceTrade.
+
+Ben: One more thing. If someone calls asking for a specific person — like they want to talk to Danny or one of the other techs by name during business hours — Clara should try to transfer them, but if the person is unavailable, take a message. Don't just say they're unavailable and hang up.
+
+Sarah: Of course. Clara will always offer to take a message and ensure the caller knows their request was captured.
+
+Ben: I think that covers it. Oh, one more thing. For the greeting, we want Clara to say "Thank you for calling Ben's Electric Solutions" not "Ben's Electric". Use the full name.
+
+Sarah: Noted. Full company name in the greeting. I think we have everything we need, Ben. We'll build this out and have your agent ready for testing within a few days.
+
+Ben: Sounds great. Thanks Sarah.

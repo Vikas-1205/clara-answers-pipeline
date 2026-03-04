@@ -1,0 +1,157 @@
+{
+  "name": "Clara Answers Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 */30 * * * *"
+            }
+          ]
+        }
+      },
+      "id": "trigger-1",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [100, 300],
+      "notes": "Triggers every 30 minutes. Can also be run manually."
+    },
+    {
+      "parameters": {
+        "command": "ls -1 /data/demo/*.txt 2>/dev/null | head -20"
+      },
+      "id": "scan-demo-1",
+      "name": "Scan Demo Files",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [300, 200],
+      "notes": "Lists all demo transcript files in the data directory."
+    },
+    {
+      "parameters": {
+        "command": "ls -1 /data/onboarding/*.txt 2>/dev/null | head -20"
+      },
+      "id": "scan-onboarding-1",
+      "name": "Scan Onboarding Files",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [300, 400],
+      "notes": "Lists all onboarding transcript files."
+    },
+    {
+      "parameters": {
+        "functionCode": "const demoFiles = $node['Scan Demo Files'].json.stdout.trim().split('\\n').filter(f => f);\nconst onboardingFiles = $node['Scan Onboarding Files'].json.stdout.trim().split('\\n').filter(f => f);\n\nconst pairs = [];\nconst demoMap = {};\n\nfor (const f of demoFiles) {\n  const name = f.split('/').pop().replace('_demo.txt', '').replace('-demo.txt', '');\n  demoMap[name] = f;\n}\n\nfor (const name of Object.keys(demoMap)) {\n  const onb = onboardingFiles.find(f => f.includes(name));\n  pairs.push({\n    account_name: name,\n    demo_file: demoMap[name],\n    onboarding_file: onb || null\n  });\n}\n\nreturn pairs.map(p => ({ json: p }));"
+      },
+      "id": "match-pairs-1",
+      "name": "Match File Pairs",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [500, 300],
+      "notes": "Matches demo and onboarding files by account name."
+    },
+    {
+      "parameters": {
+        "command": "cd /scripts/.. && python3 -c \"\nimport sys; sys.path.insert(0, '.')\nfrom scripts.memo_generator import process_demo_transcript\nfrom scripts.agent_spec_generator import process_memo_to_spec\nimport json\n\ncompany = '{{ $json.account_name }}'.replace('-', ' ').replace('_', ' ').title()\nmemo = process_demo_transcript('{{ $json.demo_file }}', company)\nspec = process_memo_to_spec(memo)\nprint(json.dumps({'status': 'success', 'account_id': memo['account_id'], 'services': len(memo.get('services_supported', [])), 'unknowns': len(memo.get('questions_or_unknowns', []))}))\n\""
+      },
+      "id": "pipeline-a-1",
+      "name": "Pipeline A: Demo → v1",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [700, 200],
+      "notes": "Runs Pipeline A: extracts data from demo transcript, generates account memo and agent spec v1."
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.onboarding_file }}",
+              "operation": "isNotEmpty"
+            }
+          ]
+        }
+      },
+      "id": "check-onboarding-1",
+      "name": "Has Onboarding?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [900, 300],
+      "notes": "Checks if an onboarding file exists for this account."
+    },
+    {
+      "parameters": {
+        "command": "cd /scripts/.. && python3 -c \"\nimport sys; sys.path.insert(0, '.')\nfrom scripts.onboarding_updater import process_onboarding\nimport json\n\naccount_id = '{{ $json.account_name }}'.lower().replace(' ', '-').replace('_', '-')\nresult = process_onboarding(account_id, '{{ $json.onboarding_file }}')\nprint(json.dumps({'status': 'success', 'account_id': account_id, 'changes': len(result['changes'])}))\n\""
+      },
+      "id": "pipeline-b-1",
+      "name": "Pipeline B: Onboarding → v2",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [1100, 200],
+      "notes": "Runs Pipeline B: processes onboarding transcript, merges with v1, generates v2 memo, spec, and changelog."
+    },
+    {
+      "parameters": {
+        "functionCode": "const items = $items();\nconst results = items.map(item => ({\n  account: item.json.account_name || 'unknown',\n  status: 'processed'\n}));\n\nreturn [{ json: { summary: results, total: results.length, timestamp: new Date().toISOString() } }];"
+      },
+      "id": "summary-1",
+      "name": "Generate Summary",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [1300, 300],
+      "notes": "Generates a run summary with all processed accounts."
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          { "node": "Scan Demo Files", "type": "main", "index": 0 },
+          { "node": "Scan Onboarding Files", "type": "main", "index": 0 }
+        ]
+      ]
+    },
+    "Scan Demo Files": {
+      "main": [
+        [{ "node": "Match File Pairs", "type": "main", "index": 0 }]
+      ]
+    },
+    "Scan Onboarding Files": {
+      "main": [
+        [{ "node": "Match File Pairs", "type": "main", "index": 0 }]
+      ]
+    },
+    "Match File Pairs": {
+      "main": [
+        [{ "node": "Pipeline A: Demo → v1", "type": "main", "index": 0 }]
+      ]
+    },
+    "Pipeline A: Demo → v1": {
+      "main": [
+        [{ "node": "Has Onboarding?", "type": "main", "index": 0 }]
+      ]
+    },
+    "Has Onboarding?": {
+      "main": [
+        [{ "node": "Pipeline B: Onboarding → v2", "type": "main", "index": 0 }],
+        [{ "node": "Generate Summary", "type": "main", "index": 0 }]
+      ]
+    },
+    "Pipeline B: Onboarding → v2": {
+      "main": [
+        [{ "node": "Generate Summary", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [
+    { "name": "clara-answers" },
+    { "name": "automation" }
+  ],
+  "triggerCount": 1
+}

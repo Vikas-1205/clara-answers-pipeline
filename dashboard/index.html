@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clara Answers — Pipeline Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <div class="logo">
+                <span class="logo-icon">🤖</span>
+                <h1>Clara Answers</h1>
+            </div>
+            <p class="subtitle">Agent Configuration Pipeline Dashboard</p>
+        </header>
+
+        <div class="controls">
+            <div class="select-group">
+                <label for="accountSelect">Select Account</label>
+                <select id="accountSelect">
+                    <option value="">— Choose an account —</option>
+                </select>
+            </div>
+            <div class="btn-group">
+                <button id="loadBtn" class="btn btn-primary" onclick="loadAccount()">Load</button>
+                <button id="refreshBtn" class="btn btn-secondary" onclick="refreshAccounts()">↻ Refresh</button>
+            </div>
+        </div>
+
+        <div id="noData" class="card info-card">
+            <p>📋 Run the pipeline first, then load the outputs here.</p>
+            <code>python scripts/batch_runner.py</code>
+        </div>
+
+        <div id="accountView" class="hidden">
+            <!-- Summary Cards -->
+            <div class="summary-cards">
+                <div class="card stat-card">
+                    <span class="stat-label">Company</span>
+                    <span id="companyName" class="stat-value">—</span>
+                </div>
+                <div class="card stat-card">
+                    <span class="stat-label">Version</span>
+                    <span id="currentVersion" class="stat-value">—</span>
+                </div>
+                <div class="card stat-card">
+                    <span class="stat-label">Services</span>
+                    <span id="serviceCount" class="stat-value">—</span>
+                </div>
+                <div class="card stat-card">
+                    <span class="stat-label">Changes (v1→v2)</span>
+                    <span id="changeCount" class="stat-value">—</span>
+                </div>
+                <div class="card stat-card">
+                    <span class="stat-label">Unknowns</span>
+                    <span id="unknownCount" class="stat-value">—</span>
+                </div>
+            </div>
+
+            <!-- Tab Navigation -->
+            <div class="tabs">
+                <button class="tab active" data-tab="memo">Account Memo</button>
+                <button class="tab" data-tab="agent">Agent Spec</button>
+                <button class="tab" data-tab="diff">Diff Viewer</button>
+                <button class="tab" data-tab="changelog">Changelog</button>
+            </div>
+
+            <!-- Tab Content: Account Memo -->
+            <div id="tab-memo" class="tab-content active">
+                <div class="version-toggle">
+                    <button class="ver-btn active" data-ver="v1" onclick="showVersion('memo', 'v1')">v1 (Demo)</button>
+                    <button class="ver-btn" data-ver="v2" onclick="showVersion('memo', 'v2')">v2 (Onboarding)</button>
+                </div>
+                <div class="card">
+                    <pre id="memoContent" class="json-view"></pre>
+                </div>
+            </div>
+
+            <!-- Tab Content: Agent Spec -->
+            <div id="tab-agent" class="tab-content hidden">
+                <div class="version-toggle">
+                    <button class="ver-btn active" data-ver="v1" onclick="showVersion('agent', 'v1')">v1 (Demo)</button>
+                    <button class="ver-btn" data-ver="v2" onclick="showVersion('agent', 'v2')">v2 (Onboarding)</button>
+                </div>
+                <div class="card">
+                    <pre id="agentContent" class="json-view"></pre>
+                </div>
+            </div>
+
+            <!-- Tab Content: Diff Viewer -->
+            <div id="tab-diff" class="tab-content hidden">
+                <div class="diff-controls">
+                    <button class="btn btn-sm" onclick="showDiff('memo')">Memo Diff</button>
+                    <button class="btn btn-sm" onclick="showDiff('agent')">Agent Spec Diff</button>
+                </div>
+                <div class="card diff-container">
+                    <div class="diff-panel">
+                        <div class="diff-header">v1 (Demo)</div>
+                        <pre id="diffLeft" class="diff-view"></pre>
+                    </div>
+                    <div class="diff-divider"></div>
+                    <div class="diff-panel">
+                        <div class="diff-header">v2 (Onboarding)</div>
+                        <pre id="diffRight" class="diff-view"></pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Changelog -->
+            <div id="tab-changelog" class="tab-content hidden">
+                <div class="card">
+                    <div id="changelogContent" class="changelog-view"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Batch Summary -->
+        <div id="batchSummary" class="hidden">
+            <h2>📊 Batch Processing Summary</h2>
+            <div class="card">
+                <div id="batchContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

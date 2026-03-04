@@ -1,0 +1,51 @@
+[Demo Call Recording - Ben's Electric Solutions]
+[Date: January 14, 2025]
+[Speakers: Sarah (Clara Sales Rep), Ben Penoyer (Owner, Ben's Electric Solutions)]
+
+Sarah: Hey Ben, thanks for taking the time today. Really appreciate you hopping on this demo call.
+
+Ben: Yeah, absolutely. We've been looking at some options to help with our phone situation. It's been a bit of a mess honestly.
+
+Sarah: I hear that a lot. So tell me a little about your business and what's been going on with your calls.
+
+Ben: Sure. So I'm Ben Penoyer, I own Ben's Electric Solutions. We're an electrical contractor based out of Columbus, Ohio. Our office is at 1247 Industrial Parkway, Columbus, OH 43228. We do residential and commercial electrical work. Panel upgrades, generator installation and service, lighting design, wiring for new construction, and we also do some specialty work with EV charger installations.
+
+Sarah: That's great. So what's the main pain point with call handling right now?
+
+Ben: The biggest issue is after hours. We get a lot of calls in the evening and on weekends, especially emergency calls. Like someone's power goes out, or they smell something burning from their panel. Those can't wait until Monday morning. Right now my guys take turns being on call, but sometimes calls get missed. A customer called last week about a sparking outlet and nobody picked up for like two hours. That's not acceptable.
+
+Sarah: Absolutely, that's a safety issue. So how do you handle emergencies currently?
+
+Ben: I have a rotation. Three of my senior electricians take turns being on call. We have a phone tree set up but honestly it doesn't always work. Sometimes the first person doesn't answer, and the backup doesn't get notified quickly enough. We need something more reliable.
+
+Sarah: And your business hours, when is your office open?
+
+Ben: We're open Monday through Friday, 7 AM to 5 PM Eastern. Sometimes we work Saturdays but the office itself is closed on weekends.
+
+Sarah: Got it. And for after hours calls, what would you consider an emergency versus something that can wait?
+
+Ben: Good question. For us, emergencies are things like no power to the whole house or business, sparking outlets or panels, electrical fire or smoke smell from anything electrical, and generator failures during storms. Basically anything that's a safety hazard or leaves someone completely without power. Things like scheduling an inspection, adding an outlet, or getting a quote for a project, those can wait until business hours.
+
+Sarah: Perfect. So let me show you how Clara would work for your business. Clara is our AI-powered answering agent. During business hours, Clara would greet callers, figure out what they need, and transfer them to your office. After hours, she'd determine if it's an emergency or not, and if it is, she'd immediately collect their information and try to connect them with your on-call tech.
+
+Ben: That sounds good. What happens if the on-call person doesn't answer?
+
+Sarah: Great question. We can set up a transfer timeout and retries. If the first person doesn't pick up within a certain number of seconds, Clara can try the next person on the list, or leave a detailed message and assure the caller someone will call back quickly.
+
+Ben: Yeah we'd want like 30 seconds maybe, then try the next person. If nobody answers after two tries, just take a message and make sure I get notified.
+
+Sarah: That's exactly how we'd configure it. Let me play a quick demo for you.
+
+[Demo call interaction plays]
+
+Ben: That actually sounds really natural. I'm impressed. What about our ServiceTrade integration? We use ServiceTrade for all our job management.
+
+Sarah: Good question. Clara can work alongside your existing tools. We'd want to understand your specific workflows with ServiceTrade to make sure everything integrates smoothly. We'll get into the details on that during onboarding if you decide to move forward.
+
+Ben: Sounds good. I think I'm interested. What are the next steps?
+
+Sarah: Great! If you'd like to move forward, we'll set up an onboarding call where we'll go through all the specifics — exact routing, your call tree, how you want emergencies handled in detail, and any special rules. Then we'll have your agent up and running.
+
+Ben: Let's do it.
+
+Sarah: Awesome. Thanks Ben, really looking forward to working with you.

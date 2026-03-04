@@ -1,0 +1,41 @@
+[Onboarding Call Recording - CoolBreeze HVAC Services]
+[Date: February 5, 2025]
+[Speakers: Sarah (Clara Onboarding), James Whitaker (Owner, CoolBreeze HVAC)]
+
+Sarah: James, let's finalize your Clara setup today.
+
+James: Perfect. I've been waiting for this. The phones have been ringing off the hook and I need relief.
+
+Sarah: Your business hours — Monday through Saturday, 8 AM to 6 PM Eastern, correct?
+
+James: Correct. One change though. On Saturdays we're only open from 9 AM to 3 PM, not the full day. So Monday through Friday 8 AM to 6 PM, and Saturday 9 AM to 3 PM Eastern. Sunday and holidays we're closed.
+
+Sarah: Got it. Weekday hours and shorter Saturday hours. Now let's talk emergencies. You mentioned no heat in winter, gas smell, and CO alarm during the demo.
+
+James: Right. Let me give you the complete list. No heat when outside temperature is below 40 degrees Fahrenheit — that's an emergency. AC failure above 95 degrees in summer counts too, especially for elderly customers or if they have medical equipment. Gas leak or gas smell is always an emergency. CO alarm triggered is always an emergency. Boiler failure, furnace failure with unusual sounds like banging or grinding, and any situation where a customer reports smoke or burning smell from their HVAC system.
+
+Sarah: That's comprehensive. Any temperature-related nuance?
+
+James: Yeah, if someone calls saying their heat is out and it's, say, 55 degrees outside, that's not really an emergency — they can wait until morning. But if it's January and below 40 degrees, or if there are vulnerable people in the house like elderly, infants, or someone with medical conditions, treat it as an emergency regardless of temperature.
+
+Sarah: Smart. Now for routing.
+
+James: Okay, so we've set up an on-call rotation now. Two techs: Danny Wheeler and Chris Patel. Danny takes Monday, Wednesday, Friday. Chris takes Tuesday, Thursday, Saturday. For the on-call routing, try the on-call tech first, give them 45 seconds. If no answer, try the other tech — even if it's not their day, they're the backup. 45 seconds for them too. If neither answers, call me at 313-555-0876. If I don't answer within 60 seconds, take a detailed message and text all three of us.
+
+Sarah: Three-tier routing: primary on-call, backup tech, then you. 45 seconds for techs, 60 for you, then message and mass text. Got it.
+
+James: Exactly. One important thing — during business hours, the office line should ring. We have two office staff now — hired a new person since the demo. If the office doesn't answer within 20 seconds, Clara should take a message and tell the caller we'll return their call within two hours during business hours.
+
+Sarah: Perfect. And for non-emergency after-hours calls?
+
+James: Take their name, number, and what system they have — furnace, AC, boiler, whatever. If it's a maintenance or tune-up request, tell them we'll call back the next business day. If it sounds like it could become urgent — like their furnace is making a weird noise but still working — tell them they can call back if it gets worse and we'll treat it as an emergency.
+
+Sarah: That's good advice to give callers. Now, any integration constraints?
+
+James: We don't use any dispatching software right now — just a shared Google calendar. So no integration concerns. But I want Clara to never give out pricing. No cost estimates, no hourly rates, nothing. People always ask "how much does it cost to fix a furnace?" and Clara should just say that pricing depends on the specific situation and our team will provide an estimate when they assess the issue.
+
+Sarah: Crystal clear. No pricing information at all.
+
+James: That's it. Let's get this thing running.
+
+Sarah: Will do, James. We'll have your agent ready for review soon.

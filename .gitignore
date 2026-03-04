@@ -1,0 +1,10 @@
+outputs/
+logs/
+changelog/
+db/
+tracker/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+pipeline.log

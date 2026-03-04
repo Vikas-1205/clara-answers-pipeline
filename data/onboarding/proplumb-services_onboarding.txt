@@ -1,0 +1,51 @@
+[Onboarding Call Recording - ProPlumb Services]
+[Date: February 10, 2025]
+[Speakers: Sarah (Clara Onboarding), Mike O'Brien (Owner, ProPlumb Services)]
+
+Sarah: Mike, let's get your Clara agent set up with all the specifics.
+
+Mike: Let's do it. I've been losing sleep — literally — answering after-hours calls. I need this working yesterday.
+
+Sarah: I hear you. Let's start with hours. Monday through Friday, 7:30 AM to 5:30 PM Eastern, correct?
+
+Mike: Correct, but I want to add something. We're going to start taking Saturday calls too. Saturday 8 AM to 1 PM Eastern. No Sundays.
+
+Sarah: So Monday through Friday 7:30 AM to 5:30 PM, Saturday 8 AM to 1 PM, Eastern time. Got it.
+
+Mike: That's right. And our address is still 892 Peachtree Industrial Boulevard, Suite 200, Atlanta, GA 30341.
+
+Sarah: Confirmed. Now let's lock down the emergency definitions. You mentioned burst pipe, major leak, sewer backup, complete water loss, gas leak, and water heater failure with flooding.
+
+Mike: Those are all still correct. I want to add a few more. Gas line damage — like if a contractor hits a gas line while digging, that's a life-threatening emergency. Sewage overflow into living spaces. And frozen pipes — especially if they haven't burst yet but the customer can see the pipes are frozen and bulging. If we can get there before they burst, we can save the customer thousands of dollars.
+
+Sarah: Three additions: gas line damage, sewage overflow, and frozen pipes at risk of bursting. All good.
+
+Mike: One thing to clarify. For gas leak or gas smell calls, Clara should tell the customer to leave the building immediately if they haven't already, and not to use any light switches or anything that could create a spark. This is a safety instruction that needs to happen before collecting their information.
+
+Sarah: That's important. Safety instruction first for gas emergencies, then collect info.
+
+Mike: Exactly. For routing, here's what I want. After hours emergency calls: try my lead tech Danny O'Connell at 404-555-0923 first. Give him 60 seconds. If he doesn't answer, try my second tech Carlos Rivera at 404-555-0187. Give Carlos 60 seconds. If Carlos doesn't answer, try me at 404-555-0456. I'll get 60 seconds too. If none of us answer — really hope that never happens — take a complete message: name, phone, address, description of the problem, and is there water actively flowing or gas smell present. Then text all three of us and send an email to dispatch@proplumbservices.com.
+
+Sarah: Three-tier routing. Danny first, Carlos second, you third. 60 seconds each. Failure mode: detailed message plus text all three plus email to dispatch.
+
+Mike: Perfect. Now for during business hours. Our office team — we have one office person, Tanya — she answers calls. If Tanya doesn't answer within 15 seconds, Clara should take a message. Tell the caller we'll return their call within one hour during business hours. Not two hours — one hour. Promise one hour, we deliver one hour.
+
+Sarah: 15-second timeout during business hours, one-hour callback promise. Got it.
+
+Mike: Important rule about pricing — I mentioned this in the demo but let me make it crystal clear. Clara must never, and I mean never, give out any pricing information. Not for drain cleaning, not for water heaters, not for emergency service, nothing. Not even a range. People will try to push — "can you give me a ballpark?" — and the answer is always "our team will provide a detailed estimate after assessing the situation, every job is different." No exceptions.
+
+Sarah: Absolute zero pricing information. Clara deflects all pricing questions.
+
+Mike: Right. One more thing about QuickBooks. We use QuickBooks for invoicing and accounting. Clara should never reference QuickBooks to any caller. And don't create any entries or records in QuickBooks. That's all handled by Tanya in the office.
+
+Sarah: No QuickBooks interaction or references. All financial operations through Tanya.
+
+Mike: Actually, I thought of one more thing. For sewer-related calls after hours — sewer backup, sewage overflow — even if the customer thinks it's not an emergency because it's just a slow drain, Clara should ask if there's any sewage visible on the floor or coming back up through drains. If yes, treat it as an emergency even if the customer didn't initially say it was an emergency. Sewer issues escalate fast.
+
+Sarah: Smart. Clara proactively checks sewer severity and escalates if there's visible sewage, even if the customer downplayed it initially.
+
+Mike: Exactly. I think that covers it all.
+
+Sarah: Great, Mike. This is very thorough. We'll have your agent ready for testing soon.
+
+Mike: Thanks Sarah. Can't wait.
